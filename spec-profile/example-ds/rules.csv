@@ -1,0 +1,6 @@
+ID,要約,リンク,区分,対象
+RUL-001,1 つの画面で目的を 1 つに絞る,design-system/v1/requirements/design/data/rules.csv,原則,全体
+RUL-002,1 画面に主ボタンは 1 つまで,design-system/v1/requirements/design/data/rules.csv,使い方,CMP-001
+RUL-003,ボタンの文言は動詞で終える（保存する・送る）,design-system/v1/requirements/design/data/rules.csv,文言,CMP-001
+RUL-004,文字と背景のコントラストを保つ,design-system/v1/requirements/design/data/rules.csv,アクセシビリティ,全体
+RUL-005,どの部品にもフォーカスと無効の状態を決める,design-system/v1/requirements/design/data/rules.csv,アクセシビリティ,全体

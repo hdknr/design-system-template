@@ -1,0 +1,25 @@
+/* 描画キットの CSS（design-system の build-outputs.py が tokens.csv から作る。手で直さない。外を読まない） */
+:root {
+  --color-blue-600: #0055ff;
+  --color-white: #ffffff;
+  --color-gray-300: #c4c4c4;
+  --color-gray-900: #111111;
+  --color-text-primary: var(--color-gray-900);
+  --color-text-on-primary: var(--color-white);
+  --color-surface-default: var(--color-white);
+  --color-button-bg: var(--color-blue-600);
+  --color-button-fg: var(--color-text-on-primary);
+  --color-field-fg: var(--color-text-primary);
+  --color-field-bg: var(--color-surface-default);
+  --border-field: 1px solid var(--color-gray-300);
+  --space-2: 8px;
+  --motion-fast: 150ms;
+}
+.ds-part {
+  display: inline-block;
+  box-sizing: border-box;
+  padding: 0.25em 0.75em;
+}
+.ds-part.ds-error {
+  outline: 2px solid currentColor;
+}

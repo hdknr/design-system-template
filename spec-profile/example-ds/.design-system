@@ -1,0 +1,5 @@
+# design-system の生成物の印（build-outputs.py が書く。手で書かない）
+# このディレクトリの全部と、下に並べたファイルは生成器が作り直す
+kit/kit.css
+kit/kit.js
+tokens/example-ds.tokens.json
